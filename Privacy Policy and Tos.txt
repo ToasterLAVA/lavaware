@@ -1,0 +1,87 @@
+PRIVACY POLICY
+Last updated: September 10, 2026
+
+This page explains what data, if any, is collected when you visit lavaware (the "Site").
+
+SUMMARY
+We do not directly collect, store, or sell any personal information. The Site is hosted on Cloudflare, with a Cloudflare Worker used solely to validate access keys and serve files to verified users. No accounts, forms, analytics, or advertising trackers are used by us.
+
+HOSTING & INFRASTRUCTURE
+The Site is hosted using Cloudflare. Like most internet infrastructure, Cloudflare automatically processes certain technical data as part of delivering the Site to you, including:
+
+- IP address
+- Browser/user-agent information
+- Request timestamps and URLs requested
+- Security/abuse-prevention signals (e.g. bot detection, rate limiting)
+
+This data is logged and processed by Cloudflare, Inc. as part of their standard content delivery and security infrastructure — not by us directly, and not for tracking or marketing. You can review Cloudflare's own privacy practices here: https://www.cloudflare.com/privacypolicy/
+
+ACCESS KEY VALIDATION
+When you submit an access key:
+
+- The key is sent to a Cloudflare Worker we operate solely to check validity and, if valid, grant access to gated content.
+- We do not store submitted keys or associate them with your identity beyond what's needed for immediate validation.
+- Standard Cloudflare request metadata (above) applies to this request like any other.
+
+COOKIES
+We do not set our own cookies. Cloudflare's security features (such as bot protection, if enabled on this Site) may set a small number of strictly necessary cookies to distinguish humans from automated traffic. These are not used for tracking or advertising.
+
+THIRD-PARTY LINKS
+The Site links to a Discord server and may link to other third-party services. Those services have their own privacy practices, which this policy does not cover.
+
+CHILDREN'S PRIVACY
+This Site is not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child has provided information to us, contact us using the details below and we will address it.
+
+CHANGES TO THIS POLICY
+We may update this policy at any time. Changes will be reflected by the "Last updated" date above.
+
+CONTACT
+Questions about this policy: join our Discord server.
+
+
+──────────────────────────────
+
+
+TERMS OF SERVICE
+Last updated: September 10, 2026
+
+By accessing or using lavaware (the "Site") or any files, scripts, or content distributed through it, you agree to these Terms. If you do not agree, do not use the Site.
+
+1. ELIGIBILITY
+You must be at least 13 years old to use this Site, in line with Discord's own minimum age requirement, since access is coordinated through our Discord server. If you are under the age of majority in your jurisdiction, you confirm you have a parent or guardian's permission to use the Site.
+
+2. NATURE OF THE CONTENT
+The Site provides access-gated tools and scripts intended for use with third-party games and platforms (e.g. Roblox, CS2). By using these tools, you acknowledge and agree that:
+
+- These tools may violate the Terms of Service of the games or platforms they are used with. Use of third-party modifications, scripts, or exploits can result in account suspension, permanent bans, loss of in-game progress or purchases, or other action taken by the game publisher or platform. You use these tools entirely at your own risk and are solely responsible for any consequences.
+- We are not affiliated with, endorsed by, or sponsored by Roblox Corporation, Valve Corporation, or any other game publisher or platform referenced on this Site.
+- We make no guarantee that any tool will go undetected by anti-cheat systems, and detection methods can change at any time without notice.
+
+3. NO WARRANTY
+All content, scripts, and tools are provided "as is" and "as available," without warranties of any kind, express or implied — including but not limited to fitness for a particular purpose, non-infringement, or that the content will be error-free, secure, or uninterrupted.
+
+4. LIMITATION OF LIABILITY
+To the fullest extent permitted by law, lavaware is not liable for any direct, indirect, incidental, or consequential damages arising from your use of the Site or its content — including but not limited to account bans, data loss, device issues, or any damages resulting from third-party platform enforcement action.
+
+5. ACCESS KEYS
+- Access keys are provided for individual use and must not be shared, sold, or redistributed without permission.
+- We reserve the right to revoke, disable, or refuse access keys at any time, for any reason, without notice or refund (if applicable).
+- Attempting to bypass, exploit, or circumvent the key-validation system outside of normal use is prohibited.
+
+6. ACCEPTABLE USE
+You agree not to:
+- Redistribute, resell, or repackage any content from the Site without permission.
+- Use the Site or its tools for any unlawful purpose.
+- Attempt to disrupt, reverse-engineer, or attack the Site's infrastructure (including the Cloudflare Workers powering it).
+
+7. THIRD-PARTY SERVICES
+Access coordination happens via our Discord server, which has its own Terms of Service and Community Guidelines that apply to your use of it, independent of these Terms.
+
+8. TERMINATION
+We may suspend or terminate your access to the Site or its content at any time, for any reason, including violation of these Terms.
+
+9. CHANGES TO THESE TERMS
+We may revise these Terms at any time. Continued use of the Site after changes are posted constitutes acceptance of the revised Terms.
+
+10. CONTACT
+Questions about these Terms: join our Discord server.
