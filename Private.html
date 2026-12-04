@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Index of /private/</title>
+<style>
+.overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.overlay.show {
+  display: flex;
+}
+
+.box {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 6px;
+  text-align: center;
+  max-width: 420px;
+  font-family: Verdana, Arial, sans-serif;
+}
+
+.box p {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 18px;
+}
+
+.box button {
+  background: #0645ad;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#rick {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+}
+
+#rick iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+</style>
+</head>
+
+<body>
+<h1>Index of /private/</h1><hr><pre>
+<a href="../">../</a>
+<a href="backups/">backups/</a>                                           03-Sep-2026 21:40                   -
+<a href="configs/">configs/</a>                                           14-Aug-2026 09:12                   -
+<a href="logs/">logs/</a>                                              03-Dec-2026 23:59                   -
+<a href="config.json.bak">config.json.bak</a>                                    14-Aug-2026 09:15                1184
+<a href="db_dump.sql.gz">db_dump.sql.gz</a>                                     02-Oct-2026 02:00               48291
+<a href="#" class="file">keys</a>                                               10-Sep-2026 03:14                2150
+<a href="users.csv">users.csv</a>                                          21-Nov-2026 17:46                9374
+</pre><hr>
+
+<div class="overlay" id="overlay">
+  <div class="box">
+    <p>Did you really think it was going to be that easy?</p>
+    <button id="close">close</button>
+  </div>
+</div>
+
+<div id="rick">
+  <iframe id="rickFrame" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+</div>
+
+<script>
+document.querySelectorAll(".file").forEach(el => {
+  el.addEventListener("click", e => {
+    e.preventDefault();
+    document.getElementById("overlay").classList.add("show");
+  });
+});
+
+document.getElementById("close").addEventListener("click", () => {
+  document.getElementById("overlay").classList.remove("show");
+  const rick = document.getElementById("rick");
+  rick.style.display = "block";
+  document.getElementById("rickFrame").src =
+    "https://www.youtube.com/embed/NNv2RHR62Rs?autoplay=1";
+});
+</script>
+
+</body>
+</html>
